@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Project Data
+chroma_db/
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+.idea/
